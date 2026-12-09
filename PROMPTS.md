@@ -12,7 +12,15 @@ Qué conservé o cambié y por qué: conserve la estruictura del codigo, solo en
 Prompt 2: 
 Objetivo: crear un menu movil desplegable sin JS
 Prompt exacto: chat ahora quiero que me ayudes a crear un menu desplegable para html pero sin usar JavasScript, la idea es que al darle click al boton menú salgan los enlaces del nav.
-Técnica aplicada: Rol: instructor / contexto: creacion de prueba / tarea: crear un menu desplegable / restricciones: ninguna.
+Técnica aplicada: Rol: instructor / contexto: creacion de prueba / tarea: crear un menu desplegable / restricciones: sin JS.
 Qué respondió la IA (resumen): me aporto el codigo con enlaces de ejemplo, luego me explico para que sirve cada elemento y tambien me aporto una sugerencia de codigo CSS para el menú.
 Qué conservé o cambié y por qué: conserve el codigo html y deseche el css porque no coincide con el proyecto.
+
+Prompt 3:
+Objetivo: crear una pregunta desplegable.
+Prompt exacto: la instrucción me pide crear una pregunta acordeon, es decir, que cuando le de click esta se desplegue y dentro de esta este la respuesta, enviame el codigo plantilla.
+Técnica aplicada: Rol: instructor / contexto: creacion de prueba / tarea: crear acordeon de preguntas desplegables / restricciones: sin JS.
+Qué respondió la IA (resumen):me indico cual es codigo, me explico de nuevo como utilizar summary y details, tambien me sugerio otro codigo CSS
+Qué conservé o cambié y por qué: conserve la plantilla html y deseche el codigo CSS porque no aplica.
+
 
