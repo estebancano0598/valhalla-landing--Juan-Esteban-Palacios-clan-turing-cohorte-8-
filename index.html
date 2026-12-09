@@ -10,7 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 </head>
-<body>
+<body id="top">
   <svg width="0" height="0" style="position: absolute;" aria-hidden="true" focusable="false">
     <symbol id="icon-activity" viewBox="0 0 24 24">
       <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
@@ -56,6 +56,18 @@
     </div>
   </header>
 
-    
+<main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrapper hero-inner">
+        <h1 class="hero-title" id="hero-title"><span class="hero-title-accent"> Soluciones inteligentes para hacer crecer </span> tu negocio en línea </h1>
+        <p class="hero-text"> Auditamos tu código, detectamos riesgos antes de que lleguen a producción y te ayudamos a lanzar software confiable.</p>
+        <form class="signup-form" action="#faq" method="get">
+          <label class="sr-only" for="hero-email"> Correo electrónico</label>
+          <input class="signup-input" id="hero-email"name="email" type="email" placeholder="correo@ejemplo.com" autocomplete="email" required>
+          <button class="btn" type="submit"> Suscribirme </button>
+        </form>
+      </div>
+    </section>
+</main>
 </body>
 </html>
