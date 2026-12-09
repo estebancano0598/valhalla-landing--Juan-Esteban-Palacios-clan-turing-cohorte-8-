@@ -131,16 +131,19 @@
         </form>
       </div>
     </section>
-    <section class="section about" id="about" aria-labelledby="about-title">
-        <div class="wrapper about-grid"> 
-        <div class="about-content">
-          <p class="tag">Nosotros</p>
-          <h2 class="section-title" id="about-title"> El mejor lugar para auditar tu software </h2>
-          <p class="section-text">Combinamos revisiones humanas y herramientas automáticas para encontrar errores, vulnerabilidades y deuda técnica. Te entregamos un reporte claro, con prioridades y pasos concretos para corregir.</p>
-          <a class="btn" href="#services">Conoce más <svg class="icon" aria-hidden="true"><use href="#icon-arrow-right"></use></svg></a>
+    <section id="about" aria-labelledby="about-title" class="py-16">
+      <div class="mx-auto grid w-full max-w-[1120px] items-center gap-10 px-4 md:grid-cols-2 md:gap-16">
+        <div>
+            <p class="mb-4 inline-block rounded-pill bg-surface px-3 py-0.5 text-xs font-medium text-accent">
+            Nosotros</p>
+          <h2 id="about-title" class="mb-4 text-[clamp(1.6rem,5vw,2.25rem)] font-semibold leading-tight">El mejor lugar para auditar tu software</h2>
+          <p class="mb-6 max-w-[60ch] text-muted">Combinamos revisiones humanas y herramientas automáticas para encontrar errores, vulnerabilidades y deuda técnica. Te entregamos un reporte claro, con prioridades y pasos concretos para corregir.</p>
+          <a href="#services" class="inline-flex items-center gap-2 rounded-pill bg-accent px-5 py-2.5 font-semibold text-on-accent transition hover:brightness-110 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">Conoce más
+            <svg class="h-5 w-5 fill-none stroke-current" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#icon-arrow-right"/></svg></a>
         </div>
-        <figure class="about-figure">
-          <img class="about-image" src="assets/img/coding-audit.jpeg" width="640" height="520" alt="Persona programando frente a varias pantallas con código"loading="lazy"></figure>
+        <figure>
+            <img src="assets/img/coding-audit.jpeg" width="640" height="520" loading="lazy" alt="Persona programando frente a varias pantallas con código" class="h-auto w-full rounded-card object-cover">
+        </figure>
       </div>
     </section>
     <section class="section services" id="services" aria-labelledby="services-title">
