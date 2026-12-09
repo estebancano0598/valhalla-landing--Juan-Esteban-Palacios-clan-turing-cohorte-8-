@@ -23,4 +23,10 @@ Técnica aplicada: Rol: instructor / contexto: creacion de prueba / tarea: crear
 Qué respondió la IA (resumen):me indico cual es codigo, me explico de nuevo como utilizar summary y details, tambien me sugerio otro codigo CSS
 Qué conservé o cambié y por qué: conserve la plantilla html y deseche el codigo CSS porque no aplica.
 
+Prompt 3:
+Objetivo: configurar tailwind.
+Prompt exacto: copie y pegue el apartado de la instruccion que hablaba sobre la instalalacción de tailwind. 
+Técnica aplicada: Rol: instructor / contexto: instrucción del documento / tarea: configurar la instalacción de tailwind / restricciones: solo versión 3.
+Qué respondió la IA (resumen): me arrojo el link y una configuración con unas medidas, colores y familias tipografícas.
+Qué conservé o cambié y por qué: cambie los valores que me aporto, solo utilice la estructura y la adapte al proyecto.
 
