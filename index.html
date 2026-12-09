@@ -40,7 +40,7 @@
     };
   </script>
 </head>
-<body id="top">
+<body class="bg-bg font-sans leading-relaxed text-ink antialiased" id="top">
   <svg width="0" height="0" style="position: absolute;" aria-hidden="true" focusable="false">
     <symbol id="icon-activity" viewBox="0 0 24 24">
       <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
@@ -120,14 +120,14 @@
   </header>
 
 <main id="main">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="wrapper hero-inner">
-        <h1 class="hero-title" id="hero-title"><span class="hero-title-accent"> Soluciones inteligentes para hacer crecer </span> tu negocio en línea </h1>
-        <p class="hero-text"> Auditamos tu código, detectamos riesgos antes de que lleguen a producción y te ayudamos a lanzar software confiable.</p>
-        <form class="signup-form" action="#faq" method="get">
-          <label class="sr-only" for="hero-email"> Correo electrónico</label>
-          <input class="signup-input" id="hero-email"name="email" type="email" placeholder="correo@ejemplo.com" autocomplete="email" required>
-          <button class="btn" type="submit"> Suscribirme </button>
+    <section aria-labelledby="hero-title" class="bg-[radial-gradient(60%_55%_at_20%_0%,rgba(214,249,138,0.14),transparent_70%)] py-16 text-center md:py-28">
+      <div class="mx-auto flex w-full max-w-[1120px] flex-col items-center gap-6 px-4">
+        <h1 id="hero-title" class="max-w-[16ch] text-[clamp(2rem,8vw,3.5rem)] font-bold leading-[1.15]"><span class="block text-accent">Soluciones inteligentes para hacer crecer</span>tu negocio en línea</h1>
+        <p class="max-w-[52ch] text-muted">Auditamos tu código, detectamos riesgos antes de que lleguen a producción y te ayudamos a lanzar software confiable. </p>
+        <form action="#faq" method="get" class="flex w-full max-w-md items-center gap-2 rounded-pill border border-muted p-1 focus-within:border-accent has-[:not(:placeholder-shown):invalid]:border-danger">
+          <label for="hero-email" class="sr-only"> Correo electrónico </label>
+          <input id="hero-email" name="email" type="email" required autocomplete="email" placeholder="correo@ejemplo.com" class="min-w-0 flex-1 bg-transparent px-4 py-2.5 text-ink outline-none placeholder:text-muted [&:not(:placeholder-shown):invalid]:text-danger">
+          <button type="submit" class="rounded-pill bg-accent px-5 py-2.5 font-semibold text-on-accent transition hover:brightness-110 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">Suscribirme</button>
         </form>
       </div>
     </section>
